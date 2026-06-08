@@ -1,6 +1,6 @@
 '''
-Author:     Omkar Santosh Gutal
-LinkedIn:   https://www.linkedin.com/in/omkar-gutal-a25935249/
+Author:     Priyanshu Gupta
+LinkedIn:   https://www.linkedin.com/in/priyanshu-gupta07/
 '''
 
 
