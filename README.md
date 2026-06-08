@@ -82,4 +82,4 @@ Full documentation and optimization guides are located in the `docs/` directory:
 - `config/` – User-editable settings files.
 - `modules/` – Core logic, helpers, and optimization code.
 
-Enjoy using **Windows-ai-job-apply-agent**! Feel free to open issues, suggest improvements, or extend the functionality.
+
